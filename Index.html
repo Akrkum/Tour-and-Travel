@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shivangi Tour and Travel Company</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to right, #74ebd5, #ACB6E5);
+      margin: 0;
+      padding: 0;
+      color: #333;
+    }
+    header {
+      background: #2c3e50;
+      color: #fff;
+      padding: 40px;
+      text-align: center;
+      animation: fadeIn 2s ease-in-out;
+    }
+    nav {
+      background: #34495e;
+      padding: 15px;
+      text-align: center;
+    }
+    nav a {
+      color: #fff;
+      margin: 0 20px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+    nav a:hover {
+      color: #ffcc00;
+    }
+    section {
+      padding: 40px;
+      text-align: center;
+    }
+    section h2 {
+      color: #2c3e50;
+      margin-bottom: 20px;
+    }
+    .price-box {
+      background: #fff;
+      border-radius: 10px;
+      padding: 20px;
+      margin: 20px auto;
+      max-width: 600px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    }
+    form {
+      max-width: 500px;
+      margin: 0 auto;
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    }
+    form input, form textarea, form select {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+    form button {
+      background: #2c3e50;
+      color: #fff;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+    form button:hover {
+      background: #ffcc00;
+      color: #000;
+    }
+    iframe {
+      border: none;
+      width: 100%;
+      height: 400px;
+      border-radius: 10px;
+      margin-top: 20px;
+    }
+    footer {
+      background: #2c3e50;
+      color: #fff;
+      text-align: center;
+      padding: 15px;
+    }
+    @keyframes fadeIn {
+      from {opacity: 0;}
+      to {opacity: 1;}
+    }
+    /* Image Slider */
+    .slider {
+      position: relative;
+      max-width: 800px;
+      margin: 20px auto;
+      overflow: hidden;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+    }
+    .slides {
+      display: flex;
+      width: 300%;
+      animation: slide 12s infinite;
+    }
+    .slides img {
+      width: 100%;
+      border-radius: 10px;
+    }
+    @keyframes slide {
+      0% {margin-left: 0;}
+      33% {margin-left: -100%;}
+      66% {margin-left: -200%;}
+      100% {margin-left: 0;}
+    }
+    /* Testimonials */
+    .testimonials {
+      max-width: 800px;
+      margin: 40px auto;
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    }
+    .testimonial {
+      display: none;
+      font-style: italic;
+    }
+    .testimonial.active {
+      display: block;
+      animation: fadeIn 2s;
+    }
+    .testimonial p {
+      margin: 10px 0;
+    }
+  </style>
+  <script>
+    let currentTestimonial = 0;
+    function showTestimonials() {
+      const testimonials = document.querySelectorAll('.testimonial');
+      testimonials.forEach((t, i) => {
+        t.classList.remove('active');
+        if (i === currentTestimonial) t.classList.add('active');
+      });
+      currentTestimonial = (currentTestimonial + 1) % testimonials.length;
+    }
+    setInterval(showTestimonials, 4000);
+    window.onload = showTestimonials;
+  </script>
+</head>
+<body>
+  <header>
+    <h1>🌍 Shivangi Tour and Travel Company 🌍</h1>
+    <p>Your trusted partner for world and India tours</p>
+  </header>
+
+  <nav>
+    <a href="#about">About Us</a>
+    <a href="#india">India Tours</a>
+    <a href="#world">World Tours</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#testimonials">Testimonials</a>
+    <a href="#booking">Booking</a>
+    <a href="#map">Map</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about">
+    <h2>About Us</h2>
+    <p>We organize group tours of 15 people to any corner of the world.  
+    Additionally, every week we arrange 2 trekking groups from Delhi within India.</p>
+  </section>
+
+  <section id="india">
+    <h2>India Tours</h2>
+    <div class="price-box">
+      <p>💰 Price per person: <strong>₹3000/- INR</strong></p>
+      <p>📍 Weekly trekking trips from Delhi (2 groups).</p>
+      <p>⏳ Booking must be done at least 1 month in advance.</p>
+    </div>
+  </section>
+
+  <section id="world">
+    <h2>World Tours</h2>
+    <div class="price-box">
+      <p>💰 Price per person: <strong>₹1,50,000/- INR</strong></p>
+      <p>🗓️ 7-day tour package includes:</p>
+      <ul style="list-style:none; padding:0;">
+        <li>🍴 3 meals per day</li>
+        <li>🚍 Sightseeing and travel arrangements</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="gallery">
+    <h2>Gallery</h2>
+    <div class="slider">
+      <div class="slides">
+        <img src="https://picsum.photos/800/400?travel1" alt="Tour Image 1">
+        <img src="https://picsum.photos/800/400?travel2" alt="Tour Image 2">
+        <img src="https://picsum.photos/800/400?travel3" alt="Tour Image 3">
+      </div>
+    </div>
+    <p>Enjoy glimpses of our exciting tours!</p>
+  </section>
+
+  <section id="testimonials">
+    <h2>Testimonials</h2>
+    <div class="testimonials">
+      <div class="testimonial active">
+        <p>"The India trekking trip was amazing! Everything was well organized and fun." – Priya S.</p>
+      </div>
+      <div class="testimonial">
+        <p>"Our world tour was unforgettable. Great food, great company, and beautiful places!" – Rahul K.</p>
+      </div>
+      <div class="testimonial">
+        <p>"Booking was easy and the staff was very helpful. Highly recommend Shivangi Tours!" – Ananya M.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="booking">
+    <h2>Booking Form</h2>
+    <form>
+      <input type="text" placeholder="Full Name" required>
+      <input type="email" placeholder="Email Address" required>
+      <input type="tel" placeholder="Phone Number" required>
+      <select required>
+        <option value="">Select Tour Type</option>
+        <option value="india">India Tour</option>
+        <option value="world">World Tour</option>
+      </select>
+      <textarea placeholder="Additional Message" rows="4"></textarea>
+      <button type="submit">Submit Booking</button>
+    </form>
+  </section>
+
+  <section id="map">
+    <h2>Our Location</h2>
+    <p>We start our tours from Delhi, India.</p>
+    <iframe src="https://www.google.com/maps/embed/v1/place?q=Delhi,India&key=YOUR_API_KEY"></iframe>
+    <p>(Replace <strong>YOUR_API_KEY</strong> with your Google Maps API key)</p>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>
